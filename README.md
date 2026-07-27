@@ -115,12 +115,3 @@ Assignment-5/
 
 ---
 
-## Author
-
-**Name:** Your Name
-
-**Registration Number:** Your Registration Number
-
-**Course:** AI-ML Assignment 5
-
-**Topic:** Employee Attrition Prediction using Decision Tree and Random Forest Classification
